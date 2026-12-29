@@ -4,62 +4,173 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Javier Povedano</title>
-  <meta name="description" content="Personal website of Javier Povedano">
+  <meta name="description" content="Personal website of Javier Povedano — Software engineer & builder.">
   <link rel="icon" href="https://avatars.githubusercontent.com/u/1552182?v=4" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
   <main class="container">
-    <header class="profile">
-      <img
-        class="avatar"
-        src="https://avatars.githubusercontent.com/u/1552182?v=4"
-        alt="Javier Povedano"
-        width="80"
-        height="80"
-      >
-      <div class="profile-info">
-        <h1>Javier Povedano</h1>
-        <p class="bio">Software engineer &amp; builder.</p>
+    <header class="hero">
+      <div class="avatar-wrap">
+        <img
+          class="avatar"
+          src="https://avatars.githubusercontent.com/u/1552182?v=4"
+          alt="Javier Povedano"
+          width="96"
+          height="96"
+        >
+      </div>
+
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="dot" aria-hidden="true"></span>
+          <span>@jpovedano</span>
+        </div>
+        <h1>I'm Javier Povedano. I solve problems.</h1>
+        <p class="bio">
+          Software Development, Music, and hedonism (in no particular order).
+        </p>
+
         <nav class="social-links" aria-label="Social media">
-          <a href="https://github.com/jpovedano" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href=https://www.linkedin.com/in/jpovedano" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="social-pill" href="https://github.com/jpovedano" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="social-pill" href="https://linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            <span>LinkedIn</span>
+          </a>
         </nav>
       </div>
     </header>
 
     <section class="projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Projects</h2>
-      <ul class="project-list">
-        <li class="project-item">
-          <a href="https://github.com/jpovedano/tumtumpa" target="_blank" rel="noopener noreferrer">
-            <span class="project-title">tumtumpa</span>
-            <span class="project-desc">Your drum practice companion.</span>
-          </a>
-        </li>
-        <li class="project-item">
-          <a href="https://github.com/jpovedano/ansible-101" target="_blank" rel="noopener noreferrer">
-            <span class="project-title">ansible-101</span>
-            <span class="project-desc">A short introduction to Ansible.</span>
-          </a>
-        </li>
-        <li class="project-item">
-          <a href="https://github.com/jpovedano/cmake-conan-tutorial" target="_blank" rel="noopener noreferrer">
-            <span class="project-title">cmake-conan-tutorial</span>
-            <span class="project-desc">A tutorial on how to create a CMake C++ project from scratch using GTest, conan.io, CTest and CPack.</span>
-          </a>
-        </li>
-        <li class="project-item">
-          <a href="https://github.com/jpovedano/flask-101" target="_blank" rel="noopener noreferrer">
-            <span class="project-title">flask-101</span>
-            <span class="project-desc">An introduction course to the Flask microframework.</span>
-          </a>
-        </li>
-      </ul>
+      <div class="section-header">
+        <h2 id="projects-heading">Projects</h2>
+      </div>
+
+      <div class="project-list">
+        <a class="project-card" href="https://github.com/jpovedano/tumtumpa" target="_blank" rel="noopener noreferrer">
+          <div class="project-thumb">
+            <!-- Replace with: <img src="assets/tumtumpa.png" alt="tumtumpa screenshot"> -->
+            <span>Screenshot</span>
+          </div>
+          <div class="project-body">
+            <div class="card-top">
+              <span class="project-title">tumtumpa</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </div>
+            <p class="project-desc">
+              Your drum practice companion. Built to help drummers stay consistent with rhythm, timing, and structured daily practice sessions.
+            </p>
+            <div class="tags">
+              <span class="tag">Audio</span>
+              <span class="tag">Practice</span>
+            </div>
+          </div>
+        </a>
+
+        <article class="project-card">
+          <div class="project-thumb">
+            <!-- Replace with: <img src="assets/anicollage.png" alt="anicollage screenshot"> -->
+            <span>Screenshot</span>
+          </div>
+          <div class="project-body">
+            <div class="card-top">
+              <a class="project-title-link" href="https://github.com/jpovedano/anicollage" target="_blank" rel="noopener noreferrer">
+                <span class="project-title">anicollage</span>
+                <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+            <p class="project-desc">
+              Collage animation tool. Slides available at <a class="inline-link" href="https://jpovedano.github.io/apovedano-collage-slides/" target="_blank" rel="noopener noreferrer">apovedano-collage-slides</a>.
+            </p>
+            <div class="tags">
+              <span class="tag">Animation</span>
+              <span class="tag">Collage</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects" aria-labelledby="tutorials-heading">
+      <div class="section-header">
+        <h2 id="tutorials-heading">Tutorials</h2>
+      </div>
+
+      <div class="project-list">
+        <a class="project-card" href="https://github.com/jpovedano/cmake-conan-tutorial" target="_blank" rel="noopener noreferrer">
+          <div class="project-thumb">
+            <!-- Replace with: <img src="assets/cmake-conan-tutorial.png" alt="cmake-conan-tutorial screenshot"> -->
+            <span>Screenshot</span>
+          </div>
+          <div class="project-body">
+            <div class="card-top">
+              <span class="project-title">cmake-conan-tutorial</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </div>
+            <p class="project-desc">
+              A step-by-step tutorial on setting up a modern CMake C++ project from scratch. Covers dependency management with conan.io, unit testing with GoogleTest, running tests via CTest, and packaging releases with CPack.
+            </p>
+            <div class="tags">
+              <span class="tag">C++</span>
+              <span class="tag">CMake</span>
+              <span class="tag">Conan</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://github.com/jpovedano/flask-101" target="_blank" rel="noopener noreferrer">
+          <div class="project-thumb">
+            <!-- Replace with: <img src="assets/flask-101.png" alt="flask-101 screenshot"> -->
+            <span>Screenshot</span>
+          </div>
+          <div class="project-body">
+            <div class="card-top">
+              <span class="project-title">flask-101</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </div>
+            <p class="project-desc">
+              An introductory hands-on course for building web applications and APIs with the Flask microframework. Walks through routing, templates, forms, and clean project structure.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Flask</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://github.com/jpovedano/ansible-101" target="_blank" rel="noopener noreferrer">
+          <div class="project-thumb">
+            <!-- Replace with: <img src="assets/ansible-101.png" alt="ansible-101 screenshot"> -->
+            <span>Screenshot</span>
+          </div>
+          <div class="project-body">
+            <div class="card-top">
+              <span class="project-title">ansible-101</span>
+              <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </div>
+            <p class="project-desc">
+              A short, practical introduction to infrastructure automation with Ansible. Covers inventories, playbooks, roles, and repeatable server provisioning.
+            </p>
+            <div class="tags">
+              <span class="tag">Ansible</span>
+              <span class="tag">DevOps</span>
+            </div>
+          </div>
+        </a>
+      </div>
     </section>
 
     <footer class="footer">
       <p>&copy; 2026 Javier Povedano</p>
+      <p class="footer-note">Built for GitHub Pages</p>
     </footer>
   </main>
 </body>
