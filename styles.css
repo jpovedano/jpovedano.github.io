@@ -280,6 +280,15 @@ body {
   object-fit: contain;
 }
 
+.project-thumb.project-thumb--logo {
+  background: #000000;
+  padding: 1rem;
+}
+
+.project-thumb.project-thumb--logo img {
+  object-fit: contain;
+}
+
 .thumb-emblem {
   display: flex;
   flex-direction: column;
